@@ -78,9 +78,9 @@ dependencies = [
 
 [[package]]
 name = "formatjs_icu_messageformat"
-version = "0.3.3"
+version = "0.3.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fb95fb9a99635d272a40b7ce26af4ac2de966e8a5ac8bf842649749765376db6"
+checksum = "532effd6bb3f9a017bb9597e868abb8a172b4b4d7b8d00cd7a9a3a57a56e88d2"
 dependencies = [
  "fixed_decimal",
  "formatjs_icu_messageformat_parser",
@@ -92,9 +92,9 @@ dependencies = [
 
 [[package]]
 name = "formatjs_icu_messageformat_parser"
-version = "2.0.1"
+version = "2.0.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fb8107fdcd780b5db425de150eb9c0c80e391069ad4e332cd99a346977d30d0c"
+checksum = "ba747dbf9a0dd39b6233f53a12d9b12c73999337cc3e1f0f92a4a68e494ddd50"
 dependencies = [
  "formatjs_icu_skeleton_parser",
  "icu",
@@ -592,9 +592,9 @@ checksum = "b6d2cec3eae94f9f509c767b45932f1ada8350c4bdb85af2fcab4a3c14807981"
 
 [[package]]
 name = "links-notation"
-version = "0.27.1"
+version = "0.31.8"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d9f029afccea88d0172f161424435d81ddedf2db29505de317c7b5fa55ef1cf4"
+checksum = "813d02bd0432e83be5851f620f45423b1b6738b3bcdcd854a6702440ab8fcfbc"
 dependencies = [
  "links-notation-macro",
  "nom",
@@ -632,9 +632,9 @@ dependencies = [
 
 [[package]]
 name = "lino-objects-codec"
-version = "0.9.3"
+version = "0.9.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "dcaeffb8d4a7dbcaad338ea6e84242c4b786ebce803ea8d8675403490f734389"
+checksum = "94964f3cc62e84d2df3c3034a199de647fea55d299d1e0cad3aca70afd2ba3ca"
 dependencies = [
  "base64",
  "links-notation",
